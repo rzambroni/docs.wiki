@@ -59,7 +59,7 @@ Update-Package -reinstall
 ```
 <br>
 
-<li>Move the i18N .exe file to the bin folder if the package manager doesn’t move it automatically.</li>
+<li>Move the i18N.postbuild.exe file to the bin folder if the package manager doesn’t move it automatically.</li>
 <li>Build solution. It should compile correctly (ctrl + shift + b)</li>
 <li>Make sure all xampp dependencies were installed correctly by opening XAMPP and checking the console for potential errors.</li>
 <li>From XAMPP: Initiate an Apache and MariaDB or MySQL server on your local machine.</li>
